@@ -8,10 +8,10 @@ introduced in 2020, however, were well received by the students, and
 we decided to keep the good aspects, while abandoning the less well
 recieved parts.
 
- . There will 1 lecture in the morning and work on projects in the afternoon.
- . You will work in teams of three.
- . You will be working on a self-defined computational astrophysics project.
- . The environment used in these projects is AMUSE.
+ * There will 1 lecture in the morning and work on projects in the afternoon.
+ * You will work in teams of three.
+ * You will be working on a self-defined computational astrophysics project.
+ * The environment used in these projects is AMUSE.
 
 To support the educational material there is a wiki with documentation
 about the course and a git page with educational material. Then, of
@@ -41,16 +41,19 @@ general.
 
 Our first life session is on September 8 at 11:15 room HL411
 
- . We will do an introductory round.
- . Then we will do a little test (Don't panic: you cannot fail)
- . We use the test results to assemble teams, and judge your initial expertise
+ * We will do an introductory round.
+ * Then we will do a little test (Don't panic: you cannot fail)
+ * We use the test results to assemble teams, and judge your initial expertise
 
 URL overview:
+ * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
+ * [Notebooks](https://github.com/amusecode/Tutorial)
+ * [Slack](https://app.slack.com/client/T0189E916DV/C018HEM4HE2)
+ * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
+ * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/20597)
+ * [git](https://github.com/spzwart/SMA-Lecture-Notes/wiki/Welcome)
 
- . wiki
- . notebooks
- . slack
- . git
+
 
 Good luck,
 
