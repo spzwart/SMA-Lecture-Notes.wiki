@@ -3,7 +3,7 @@
 
 ### Instructors:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
- * Assistants: [Martijn Wilhelm](mailto:wilhelm@strw.leidenuniv.nl) and [Veronica Saz Ulibarrena] (mailto:ulibarrena@strw.leidenuniv.nl)
+ * Assistants: [Martijn Wilhelm](mailto:wilhelm@strw.leidenuniv.nl) and [Veronica Saz Ulibarrena](mailto:ulibarrena@strw.leidenuniv.nl)
 
 ### Objectives:
 In this course you will learn how to perform research with existing
