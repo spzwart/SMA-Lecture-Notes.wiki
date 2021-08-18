@@ -50,10 +50,8 @@ URL overview:
  * [Notebooks](https://github.com/amusecode/Tutorial)
  * [Slack](https://app.slack.com/client/T0189E916DV/C018HEM4HE2)
  * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
- * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/20597)
+ * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/38662)
  * [git](https://github.com/spzwart/SMA-Lecture-Notes/wiki/Welcome)
-
-
 
 Good luck,
 
